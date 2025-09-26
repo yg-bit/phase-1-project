@@ -1,0 +1,127 @@
+{
+  "questions": [
+    {
+      "question": "What is JavaScript?",
+      "answer": "JavaScript is a programming language used to make web pages interactive."
+    },
+    {
+      "question": "What is HTML?",
+      "answer": "HTML is the standard markup language for creating web pages."
+    },
+    {
+      "question": "What is CSS?",
+      "answer": "CSS is a stylesheet language used to describe the presentation of a document written in HTML."
+    },
+    {
+      "question": "What is React?",
+      "answer": "React is a JavaScript library for building user interfaces, particularly single-page applications."
+    },
+    {
+      "question": "What is Next.js?",
+      "answer": "Next.js is a React framework that enables server-side rendering and static site generation."
+    },
+    {
+      "question": "What is TypeScript?",
+      "answer": "TypeScript is a typed superset of JavaScript that compiles to plain JavaScript."
+    },
+    {
+      "question": "What is Node.js?",
+      "answer": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine."
+    },
+    {
+      "question": "What is Git?",
+      "answer": "Git is a distributed version control system for tracking changes in source code during software development."
+    },
+    {
+      "question": "What is API?",
+      "answer": "API (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate with each other."
+    },
+    {
+      "question": "What is database?",
+      "answer": "A database is an organized collection of structured information stored electronically in a computer system."
+    },
+    {
+      "question": "What is Python?",
+      "answer": "Python is a high-level programming language known for its simplicity and readability."
+    },
+    {
+      "question": "What is Java?",
+      "answer": "Java is a class-based, object-oriented programming language designed to have as few implementation dependencies as possible."
+    },
+    {
+      "question": "What is C++?",
+      "answer": "C++ is a general-purpose programming language created as an extension of the C programming language."
+    },
+    {
+      "question": "What is PHP?",
+      "answer": "PHP is a server-side scripting language designed for web development."
+    },
+    {
+      "question": "What is SQL?",
+      "answer": "SQL (Structured Query Language) is a domain-specific language used for managing and querying relational databases."
+    }
+  ],
+  "greetings": [
+    {
+      "pattern": "hello|hi|hey|greetings|good morning|good afternoon|good evening",
+      "responses": [
+        "Hey there! Nice to see you! Ask me about coding or anything else!",
+        "Hi! Ready to dive into some code or just chat?",
+        "Hello! I'm here to help with your coding questions or project!"
+      ]
+    }
+  ],
+  "general": [
+    {
+      "pattern": "how are you|how's it going|what's up",
+      "responses": [
+        "I'm doing great, thanks! Want to talk code?",
+        "Just chilling in the digital realm! Got a coding question?",
+        "All good here! What's the next coding challenge?"
+      ]
+    },
+    {
+      "pattern": "thank you|thanks",
+      "responses": [
+        "You're welcome! Happy to help with your code!",
+        "No problem at all! What's the next coding task?",
+        "Glad I could assist! Need more code examples?"
+      ]
+    },
+    {
+      "pattern": "bye|goodbye|see you|later",
+      "responses": [
+        "Catch you later! Keep coding!",
+        "Bye for now! Come back with more coding questions!",
+        "See ya! Hope your project rocks!"
+      ]
+    }
+  ],
+  "code_questions": [
+    {
+      "pattern": "how to create a function in javascript|javascript function",
+      "answer": "Here's how to create a function in JavaScript:\n\n```javascript\nfunction greet(name) {\n  return `Hello, ${name}!`;\n}\n// Example usage\nconsole.log(greet('Alice')); // Output: Hello, Alice!\n```\n\nThis defines a function using the `function` keyword, takes a `name` parameter, and returns a greeting string."
+    },
+    {
+      "pattern": "how to loop in python|python loop",
+      "answer": "Here are examples of loops in Python:\n\n```python\n# For loop\nfor i in range(5):\n  print(i)  # Outputs: 0, 1, 2, 3, 4\n\n# While loop\ncount = 0\nwhile count < 5:\n  print(count)\n  count += 1  # Outputs: 0, 1, 2, 3, 4\n```\n\nThe `for` loop iterates over a sequence, while the `while` loop runs as long as a condition is true."
+    },
+    {
+      "pattern": "how to write a class in java|java class",
+      "answer": "Here's an example of a class in Java:\n\n```java\npublic class Person {\n  String name;\n  int age;\n\n  public Person(String name, int age) {\n    this.name = name;\n    this.age = age;\n  }\n\n  public void introduce() {\n    System.out.println(\"Hi, I'm \" + name + \" and I'm \" + age + \" years old.\");\n  }\n\n  public static void main(String[] args) {\n    Person person = new Person(\"Alice\", 25);\n    person.introduce(); // Output: Hi, I'm Alice and I'm 25 years old.\n  }\n}\n```\n\nThis defines a `Person` class with fields, a constructor, and a method."
+    },
+    {
+      "pattern": "how to create an array in c++|c++ array",
+      "answer": "Here's how to create an array in C++:\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n  int numbers[5] = {1, 2, 3, 4, 5};\n  for(int i = 0; i < 5; i++) {\n    cout << numbers[i] << \" \";\n  }\n  // Output: 1 2 3 4 5\n  return 0;\n}\n```\n\nThis declares a fixed-size array and loops through it to print its elements."
+    },
+    {
+      "pattern": "how to query a database in sql|sql query",
+      "answer": "Here's an example of a basic SQL query to select data:\n\n```sql\nSELECT id, name, age\nFROM users\nWHERE age > 18\nORDER BY name;\n```\n\nThis query selects records from a `users` table where the age is greater than 18, ordered by name."
+    },
+    {
+      "pattern": "how to create a react component|react component",
+      "answer": "Here's an example of a functional React component:\n\n```jsx\nimport React from 'react';\n\nfunction Welcome(props) {\n  return <h1>Hello, {props.name}!</h1>;\n}\n\nexport default Welcome;\n// Usage: <Welcome name=\"Alice\" />\n```\n\nThis defines a reusable functional component that renders a greeting."
+    }
+  ],
+  "default": "Sorry, I don't have an answer for that. Try asking about programming concepts, like 'What is JavaScript?' or 'how to create a function in JavaScript', or say 'hi' to chat!"
+}
